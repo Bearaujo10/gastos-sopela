@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <applicationVisibilities>
+        <application>Gastos_Sopela</application>
+        <visible>true</visible>
+    </applicationVisibilities>
     <label>Gastos Sopela Acceso</label>
     <description>Acceso al objeto Gasto para registrar y consultar gastos.</description>
     <objectPermissions>
