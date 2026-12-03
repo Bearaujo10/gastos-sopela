@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Importe_Positivo</fullName>
+    <active>true</active>
+    <description>El importe de un gasto tiene que ser mayor que cero.</description>
+    <errorConditionFormula>Importe__c &lt;= 0</errorConditionFormula>
+    <errorDisplayField>Importe__c</errorDisplayField>
+    <errorMessage>El importe tiene que ser mayor que 0 €.</errorMessage>
+</ValidationRule>
